@@ -61,32 +61,18 @@
 
 //------------------------problem: 5 -----------------------------
 
-// Problem 5 — Class Syntax
-// Topic: class, constructor, methods
-//  Description:
-//  Create a class Book with properties title and author.
-//  Add a method describe() that returns "Book: <title> by <author>".
-// Example:
+// class properties {
+//     constructor(book,title) {
+//         this.book = book
+//         this.title = title
+//     }
+//     describe(){
+//         return console.log(`Book:${this.book} by ${this.title}`)
+//     }
+// }
 
-// const b = new Book('1984', 'George Orwell');
-// b.describe(); // "Book: 1984 by George Orwell"
-// Hint: Define methods inside the class body (not with function keyword).
-
-
-class properties {
-    constructor(book,title) {
-        this.book = book
-        this.title = title
-    }
-    describe(){
-        return console.log(`Book:${this.book} by ${this.title}`)
-    }
-}
-
-let e = new properties("1995","Harry potter")
-e.describe()
-
-
+// let e = new properties("1995","Harry potter")
+// e.describe()
 
 
 
@@ -141,3 +127,19 @@ e.describe()
 // }
 // let l = new lion("lion1222")
 // let a = new animal ("animal2323")
+
+//------------------------problem: 8 -----------------------------
+
+
+// function student(name) {
+//     this.name = name
+// }
+
+// student.prototype.sayHi = function () {
+//    console.log(`Hi ${this.name}`) 
+// }
+// let s1 = new student("Ali")
+// let s2 = new student("sara")
+// s2.sayHi()
+
+// console.log(s1.sayHi === s2.sayHi); 
